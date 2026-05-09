@@ -1,0 +1,55 @@
+# ==============================
+# xuanke5 - 学生选课系统（课堂演示项目）
+# ==============================
+
+# 课设文档（含考查方案、评分表、报告模板，不公开推送）
+doc/
+
+# 编译输出
+out/
+*.class
+bin/
+build/
+
+# 第三方 jar 包（需自行下载，见 README）
+libs/
+
+# 操作系统生成文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE 配置
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# 日志文件
+*.log
+
+# 压缩包
+*.zip
+*.rar
+*.7z
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+*~
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbdist/
+/.nb-gradle/
